@@ -1,4 +1,4 @@
-**Super Metroid**
+# Super Metroid
 
 SNES, 1994
 

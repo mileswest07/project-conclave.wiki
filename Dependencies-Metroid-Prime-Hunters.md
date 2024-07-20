@@ -1,4 +1,4 @@
-**Metroid Prime Hunters**
+# Metroid Prime Hunters
 
 NDS, 2006
 

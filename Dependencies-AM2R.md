@@ -1,4 +1,4 @@
-**AM2R**
+# AM2R
 
 Another Metroid 2 Remake
 

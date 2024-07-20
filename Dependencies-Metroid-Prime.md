@@ -1,4 +1,4 @@
-**Metroid Prime**
+# Metroid Prime
 
 GCN, 2002
 

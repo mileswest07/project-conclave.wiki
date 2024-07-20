@@ -1,4 +1,4 @@
-**Metroid II: Return of Samus**
+# Metroid II: Return of Samus
 
 GB, 1991
 

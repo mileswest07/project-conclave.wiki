@@ -1,4 +1,4 @@
-**Metroid**
+# Metroid
 
 NES, 1986
 

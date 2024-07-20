@@ -1,4 +1,4 @@
-**Metroid: Zero Mission**
+# Metroid: Zero Mission
 
 GBA, 2004
 

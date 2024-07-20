@@ -1,4 +1,4 @@
-**Metroid: Rogue Dawn**
+# Metroid: Rogue Dawn
 
 ROMhack, NES, published 2017
 

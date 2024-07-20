@@ -1,4 +1,4 @@
-**Metroid: Fusion**
+# Metroid: Fusion
 
 GBA, 2002
 
