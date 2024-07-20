@@ -44,7 +44,7 @@ Inspired by Gamemaker's Toolkit dependency chart designs via his Boss Keys serie
 
 Trademarked games:
 
-- Metroid (NES)
+- [Metroid (NES)](../Metroid)
 - Metroid II: Return of Samus (GB)
 - Super Metroid (SNES)
 - Metroid: Fusion (GBA)
