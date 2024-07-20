@@ -4,7 +4,11 @@ NES, 1986
 
 ----
 
+## Simplified Dependency Chart
+
 ![Dependency chart for NES Metroid upgrades and major bosses](https://i.imgur.com/ZGHUtbb.png)
+
+## Dependency Maps, by area
 
 ### Brinstar
 
