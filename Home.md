@@ -57,7 +57,7 @@ Trademarked games:
 - [Metroid: Other M (Wii)](./Dependencies-Metroid-Other-M)
 - Metroid Prime: Federation Force (3DS)
 - [Metroid: Samus Returns (3DS)](./Dependencies-Metroid-Samus-Returns)
-- [Metroid: Dread (Switch)](./Dependencies-Metroid-Dread)
+- Metroid: Dread (Switch)
 
 Fangames and notable ROMhacks:
 
@@ -65,6 +65,6 @@ Fangames and notable ROMhacks:
 - [AM2R (by DoctorM64)](./Dependencies-AM2R)
 - [Metroid: Rogue Dawn](./Dependencies-Metroid-Rogue-Dawn)
 - [Metroid: A New Galaxy (by u/Kelly_Crystal)](./Dependencies-Metroid-A-New-Galaxy)
-- [Metroid: The Threat Never Ends (by u/Kelly_Crystal)](./Dependencies-Metroid-The-Threat-Never-Ends)
+- Metroid: The Threat Never Ends (by u/Kelly_Crystal)
 - [Prime 2D (by Team SCU)](./Dependencies-Prime-2D)
 

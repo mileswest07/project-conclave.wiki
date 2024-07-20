@@ -42,7 +42,7 @@ Dependency Charts
 - [Metroid: Other M (Wii)](./Dependencies-Metroid-Other-M)
 - [Metroid: Fusion (GBA)](./Dependencies-Metroid-Fusion)
     - [Metroid: A New Galaxy (by u/Kelly-Crystal)](./Dependencies-Metroid-A-New-Galaxy)
-    -[Metroid: The Threat Never Ends (by u/Kelly-Crystal)
+    - Metroid: The Threat Never Ends (by u/Kelly-Crystal)
 - Metroid: Dread (Switch)
 
 - [Metroid Prime (GCN)](./Dependencies-Metroid-Prime)
