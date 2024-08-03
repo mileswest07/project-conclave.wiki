@@ -29,7 +29,7 @@ Item Checklists
     - ZIIAOL (by Hoverbat)
 - The Legend of Zelda: A Link to the Past (SNES)
 
-Dependency Charts
+[Dependency Charts](./Dependencies)
 
 - [Metroid (NES)](./Dependencies-Metroid)
     - [Metroid: Rogue Dawn (ROMhack)](./Dependencies-Metroid-Rogue-Dawn)
