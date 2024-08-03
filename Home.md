@@ -40,7 +40,7 @@ Fangames and notable ROMhacks:
 
 Inspired by Gamemaker's Toolkit dependency chart designs via his Boss Keys series, the following pages show the images of each location in the game, with the relevant dependency charts and items. Any additional notes will be included on a per-location basis.
 
-- Main page, with further explanation
+- [Main page, with further explanation](./Dependencies)
 
 Trademarked games:
 
