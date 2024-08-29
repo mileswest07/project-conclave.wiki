@@ -1,6 +1,6 @@
 [Table of Contents](./Home)
 
-Item Checklists
+# Item Checklists
 
 - Metroid (NES)
     - Metroid: Rogue Dawn (ROMhack)
@@ -29,7 +29,9 @@ Item Checklists
     - ZIIAOL (by Hoverbat)
 - The Legend of Zelda: A Link to the Past (SNES)
 
-[Dependency Charts](./Dependencies)
+- Castlevania: Symphony of the Night (PSX)
+
+# [Dependency Charts](./Dependencies)
 
 - [Metroid (NES)](./Dependencies-Metroid)
     - [Metroid: Rogue Dawn (ROMhack)](./Dependencies-Metroid-Rogue-Dawn)
