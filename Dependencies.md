@@ -8,7 +8,7 @@
 
 #### Chart usage
 
-![Dependency chart usage examples](https://i.imgur.com/BY2Uul0.png)
+![Dependency chart usage examples](https://i.imgur.com/g0gENEj.png)
 
 ## Table of Contents
 
