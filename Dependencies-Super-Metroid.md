@@ -6,31 +6,31 @@ SNES, 1994
 
 ## Simplified Dependency Chart
 
-![Dependency chart for Super Metroid upgrades and major goals](https://i.imgur.com/Oe3Pkev.png)
+![Dependency chart for Super Metroid upgrades and major goals](https://i.imgur.com/8lOocWk.png)
 
 ## Dependency Maps, by area
 
 ### Crateria
 
-![Crateria](https://i.imgur.com/K7GeQQi.png)
+![Crateria](https://i.imgur.com/4oIJ4AC.png)
 
 ### Brinstar
 
-![Brinstar](https://i.imgur.com/t1zjB6e.png)
+![Brinstar](https://i.imgur.com/xMioksH.png)
 
 ### Norfair
 
-![Norfair](https://i.imgur.com/UlSNyyA.png)
+![Norfair](https://i.imgur.com/WLBDtrt.png)
 
 ### Wrecked Ship
 
-![Wrecked Ship](https://i.imgur.com/hl8Akzn.png)
+![Wrecked Ship](https://i.imgur.com/G3ULoBU.png)
 
 ### Maridia
 
-![Maridia](https://i.imgur.com/UzIIaWc.png)
+![Maridia](https://i.imgur.com/CAtlyh4.png)
 
 ### Tourian
 
-![Tourian](https://i.imgur.com/eoEC7ie.png)
+![Tourian](https://i.imgur.com/fqPAoOo.png)
 

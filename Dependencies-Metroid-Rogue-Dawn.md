@@ -8,31 +8,31 @@ Grimlock, Optomon, snarfblam and team
 
 ## Simplified Dependency Chart
 
-![Summarized dependency tree](https://i.imgur.com/CAzTRfL.png)
+![Summarized dependency tree](https://i.imgur.com/iKrSo9j.png)
 
 ## Dependency Maps, by area
 
 ### Space Pirate Mothership
 
-![Space Pirate Mothership](https://i.imgur.com/4VXTSRR.png)
+![Space Pirate Mothership](https://i.imgur.com/4UHpXEb.png)
 
 ### Surface Caverns
 
-![Surface Caverns: Desolate Surface + Underwater Caverns](https://i.imgur.com/tKqyiwH.png)
+![Surface Caverns: Desolate Surface + Underwater Caverns](https://i.imgur.com/aBfYYdz.png)
 
 ### Volga
 
-![Volga: Bone Yard](https://i.imgur.com/FWA8Or9.png)
+![Volga: Bone Yard](https://i.imgur.com/4UsWpC1.png)
 
 ### Vaara
 
-![Vaara: Chozo Jungle and Chozo Ruins](https://i.imgur.com/zF9Txkq.png)
+![Vaara: Chozo Jungle and Chozo Ruins](https://i.imgur.com/wPWZtXr.png)
 
 ### Federation Ship
 
-![Federation Ship](https://i.imgur.com/hQiUUEW.png)
+![Federation Ship](https://i.imgur.com/vwV8I5Z.png)
 
 ### Metroid Nest
 
-![Metroid Nest](https://i.imgur.com/fFrwWhS.png)
+![Metroid Nest](https://i.imgur.com/6xWbkyU.png)
 
