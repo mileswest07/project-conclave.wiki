@@ -4,16 +4,20 @@ PC, 2021
 
 Team SCU
 
+Maps bellow currently covering v0.1.21.4.1
+
 ----
 
 ## Simplified Dependency Chart
 
-![Dependency chart for Prime 2D upgrades, major bosses, and keys](https://i.imgur.com/Y326QoB.png)
+![Dependency chart for Prime 2D upgrades, major bosses, and keys](https://i.imgur.com/EbnvzP7.png)
 
-## Tallon Overworld and Chozo Ruins, without Artifacts
+## Dependency Maps, by area
 
-![Tallon Overworld and Chozo Ruins, without Artifacts](https://i.imgur.com/7vJ7kib.png)
+### Tallon Overworld
 
-## Tallon Overworld and Chozo Ruins, Artifacts revealed
+![Tallon Overworld](https://i.imgur.com/N0n6ZDD.png)
 
-![Tallon Overworld and Chozo Ruins, Artifacts revealed](https://i.imgur.com/WTSGaqX.png)
+### Chozo Ruins
+
+![Chozo Ruins](https://i.imgur.com/g5MllvL.png)
