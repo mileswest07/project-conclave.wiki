@@ -12,24 +12,24 @@ GB, 1991
 
 ### Main Tunnel
 
-![Main Tunnel](https://i.imgur.com/I9wi0Cs.png)
+![Main Tunnel](https://i.imgur.com/yjqUcrD.png)
 
 ### Area 1
 
-![Area 1](https://i.imgur.com/i7KGFDY.png)
+![Area 1](https://i.imgur.com/Mf2xDnJ.png)
 
 ### Area 2
 
-![Area 2](https://i.imgur.com/yToNe3G.png)
+![Area 2](https://i.imgur.com/R9x1Sug.png)
 
 ### Area 3
 
-![Area 3](https://i.imgur.com/LgqBJMk.png)
+![Area 3](https://i.imgur.com/lWuaOfP.png)
 
 ### Area 5
 
-![Area 5](https://i.imgur.com/MNATTY8.png)
+![Area 5](https://i.imgur.com/SnXMUN6.png)
 
 ### Omega Nest, Final Area
 
-![Omega Nest, Final Area](https://i.imgur.com/Ep4DmnZ.png)
+![Omega Nest, Final Area](https://i.imgur.com/qaaYvXS.png)
