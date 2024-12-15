@@ -30,7 +30,7 @@ Wii, 2010
 
 ### Sector 2 - Cryosphere
 
-![Sector 2 - Cryosphere](https://i.imgur.com/DFzdMfU.png)
+![Sector 2 - Cryosphere](https://i.imgur.com/hucH1jN.png)
 
 ### Bioweapon Research Center
 

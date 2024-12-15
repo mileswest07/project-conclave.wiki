@@ -16,7 +16,7 @@ Milton Guasti (DoctorM64)
 
 ### Main Tunnel, Research Site, Mining Facility
 
-![Main Tunnel, Research Site, Mining Facility]([img]https://i.imgur.com/lH25uax.png[/img]
+![Main Tunnel, Research Site, Mining Facility](https://i.imgur.com/lH25uax.png)
 
 ### Area 1 - Golden Temple
 

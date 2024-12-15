@@ -31,7 +31,7 @@ Trademarked games:
 
 Fangames and notable ROMhacks:
 
-- Metroid Confrontation (by DoctorM64)
+- [Metroid Confrontation (by DoctorM64)](./Dependencies-Metroid-Confrontation)
 - [AM2R (by DoctorM64)](./Dependencies-AM2R)
 - [Metroid: Rogue Dawn](./Dependencies-Metroid-Rogue-Dawn)
 - [Metroid: A New Galaxy (by u/Kelly_Crystal)](./Dependencies-Metroid-A-New-Galaxy)

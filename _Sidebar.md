@@ -37,7 +37,7 @@
     - [Metroid: Rogue Dawn (ROMhack)](./Dependencies-Metroid-Rogue-Dawn)
     - [Metroid: Zero Mission (GBA)](./Dependencies-Metroid-Zero-Mission)
 - [Metroid II: Return of Samus (GB)](./Dependencies-Metroid-II)
-    - Metroid Confrontation (by DoctorM64)
+    - [Metroid Confrontation (by DoctorM64)](./Dependencies-Metroid-Confrontation)
     - [AM2R (by DoctorM64)](./Dependencies-AM2R)
     - [Metroid: Samus Returns (3DS)](./Dependencies-Metroid-Samus-Returns)
 - [Super Metroid (SNES)](./Dependencies-Super-Metroid)
