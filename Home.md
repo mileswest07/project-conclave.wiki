@@ -58,7 +58,7 @@ Trademarked games:
 - [Metroid: Other M (Wii)](./Dependencies-Metroid-Other-M)
 - Metroid Prime: Federation Force (3DS)
 - [Metroid: Samus Returns (3DS)](./Dependencies-Metroid-Samus-Returns)
-- Metroid: Dread (Switch)
+- [Metroid: Dread (Switch)](./Dependencies-Metroid-Dread)
 
 Fangames and notable ROMhacks:
 

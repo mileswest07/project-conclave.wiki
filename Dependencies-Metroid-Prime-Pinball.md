@@ -6,4 +6,4 @@ NDS, 2005
 
 ## Dependency Chart
 
-![Dependency chart](https://i.imgur.com/aUbj3mM.png)
+![Dependency chart](https://i.imgur.com/rVdCams.png)

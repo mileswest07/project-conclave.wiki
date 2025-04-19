@@ -14,8 +14,8 @@ Maps bellow currently covering v2.5
 
 ## Simplified Dependency Chart
 
-![Summary of item dependencies](https://i.imgur.com/Y8W69Rd.png)
+![Summary of item dependencies](https://i.imgur.com/Yu6UFN5.png)
 
 ## Full Dependency Map
 
-![Full item dependency map](https://i.imgur.com/N8NrXeq.png)
+![Full item dependency map](https://i.imgur.com/g8matjM.png)

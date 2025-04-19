@@ -6,41 +6,47 @@ GBA, 2004
 
 ## Simplified Dependency Chart
 
-![Dependency chart for Metroid Zero Mission upgrades and major goals](https://i.imgur.com/zep6fJG.png)
+![Dependency chart for Metroid Zero Mission upgrades and major goals](https://i.imgur.com/JF7iGNa.png)
 
 ## Dependency Maps, by area
 
 ### Brinstar
 
-![Brinstar](https://i.imgur.com/fZ6rPLr.png)
+![Brinstar](https://i.imgur.com/39ZBWVy.png)
 
 ### Norfair
 
-![Norfair](https://i.imgur.com/tPLsZRe.png)
+![Norfair](https://i.imgur.com/Ie0xBpT.png)
 
 ### Crateria
 
-![Crateria](https://i.imgur.com/ecjqxus.png)
+![Crateria](https://i.imgur.com/qgCGXem.png)
 
 ### Kraid
 
-![Kraid](https://i.imgur.com/wJg5gnm.png)
+![Kraid](https://i.imgur.com/NQtGIKN.png)
 
 ### Ridley
 
-![Ridley](https://i.imgur.com/mINw9r7.png)
+#### Main
+
+![Ridley, Main](https://i.imgur.com/wYrltmp.png)
+
+#### Tunnels
+
+![Ridley, Tunnels](https://i.imgur.com/Pvq37un.png)
 
 ### Tourian
 
-![Tourian](https://i.imgur.com/Kx765kx.png)
+![Tourian](https://i.imgur.com/ej1s0nY.png)
 
 ### Chozodia
 
 #### ZSS Start
 
-![Chozodia, ZSS Start](https://i.imgur.com/wYvKbd0.png)
+![Chozodia, ZSS Start](https://i.imgur.com/eoQ76Ud.png)
 
 #### Main Start
 
-![Chozodia, Main](https://i.imgur.com/Y173Q4s.png)
+![Chozodia, Main](https://i.imgur.com/44vS4ng.png)
 
