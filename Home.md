@@ -51,7 +51,7 @@ Trademarked games:
 - [Metroid: Fusion (GBA)](./Dependencies-Metroid-Fusion)
 - [Metroid Prime (GCN)](./Dependencies-Metroid-Prime)
 - [Metroid: Zero Mission (GBA)](./Dependencies-Metroid-Zero-Mission)
-- [Metroid Prime 2: Echoes (GCN)](./Dependencies-Metroid_Prime-2-Echoes)
+- [Metroid Prime 2: Echoes (GCN)](./Dependencies-Metroid-Prime-2-Echoes)
 - [Metroid Prime Pinball (NDS)](./Dependencies-Metroid-Prime-Pinball)
 - [Metroid Prime: Hunters (NDS)](./Dependencies-Metroid-Prime-Hunters)
 - [Metroid Prime 3: Corruption (Wii)](./Dependencies-Metroid-Prime-3-Corruption)
